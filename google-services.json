@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "623610291491",
+    "project_id": "local-bite-15b89",
+    "storage_bucket": "local-bite-15b89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623610291491:android:d713d83d2a739518945896",
+        "android_client_info": {
+          "package_name": "com.package.localbite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMDUWDw2lRlNFPtQJaLUWikbhJ60ZmArQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
